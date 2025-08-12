@@ -1,2 +1,2 @@
-# Inversi-n3D_AGCM
+# Inversion3D_AGCM
 Inversión3D_AGCM
